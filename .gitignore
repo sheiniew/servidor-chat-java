@@ -1,0 +1,43 @@
+# Archivos compilados
+*.class
+
+# Carpeta build
+build/
+
+# Carpeta dist
+dist/
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# Maven
+target/
+
+# Gradle
+.gradle/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
